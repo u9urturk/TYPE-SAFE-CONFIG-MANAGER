@@ -1,0 +1,41 @@
+# Source files (compiled versions in dist/)
+src/
+*.ts
+!*.d.ts
+
+# Config files
+tsconfig.json
+.env
+.env.*
+!.env.example
+
+# Development files
+.vscode/
+.idea/
+*.log
+*.lock
+
+# Test files
+tests/
+__tests__/
+*.test.ts
+*.spec.ts
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# Documentation (keep README.md)
+docs/
+
+# Git
+.git/
+.gitignore
+
+# Dependencies
+node_modules/
+
+# Build artifacts
+*.tsbuildinfo
+.turbo/

@@ -1,0 +1,65 @@
+{
+  "name": "@u9urturk-org/type-safe-config-manager",
+  "version": "1.0.0",
+  "description": "Type-safe, validated configuration management for Node.js applications using Zod",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "config-manager-init": "./bin/init.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    ".env.example",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "validate": "node scripts/validate-package.js",
+    "prepublishOnly": "pnpm run clean && pnpm run build && pnpm run validate"
+  },
+  "keywords": [
+    "config",
+    "configuration",
+    "environment",
+    "env",
+    "validation",
+    "type-safe",
+    "zod",
+    "typescript",
+    "schema",
+    "runtime-validation"
+  ],
+  "author": "Uğur Türk <u9urturk@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/u9urturk-org/type-safe-config-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/u9urturk-org/type-safe-config-manager/issues"
+  },
+  "homepage": "https://github.com/u9urturk-org/type-safe-config-manager#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "typescript": "^5.7.2"
+  }
+}

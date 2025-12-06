@@ -1,0 +1,23 @@
+{
+  "name": "type-safe-config-tester",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive testing tool for type-safe-config-manager",
+  "scripts": {
+    "test": "tsx src/index.ts",
+    "test:valid": "tsx src/index.ts",
+    "test:invalid": "NODE_ENV=invalid tsx src/index.ts",
+    "test:missing": "tsx src/index.ts --no-env",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@u9urturk-org/type-safe-config-manager": "file:../..",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "tsx": "^4.7.0",
+    "typescript": "^5.7.2"
+  }
+}
